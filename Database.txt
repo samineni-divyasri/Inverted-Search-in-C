@@ -1,0 +1,6 @@
+c 1 file3.txt 1
+embedded 2 file2.txt 1 file1.txt 1
+hello 2 file3.txt 1 file1.txt 2
+linux 1 file2.txt 1
+programming 1 file3.txt 1
+systems 2 file2.txt 1 file1.txt 1

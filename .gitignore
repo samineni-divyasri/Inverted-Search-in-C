@@ -1,0 +1,29 @@
+
+# Compiled executable files
+*.exe
+*.out
+a.out
+inverted_search
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.log
+core
+core.*
+
+# Generated database files
+*.db
+*.dat
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
